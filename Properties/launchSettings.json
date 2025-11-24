@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "maganghub (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "maganghub (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

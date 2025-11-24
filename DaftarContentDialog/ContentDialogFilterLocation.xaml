@@ -1,0 +1,72 @@
+<Page
+    x:Class="maganghub.DaftarContentDialog.ContentDialogFilterLocation"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:maganghub.DaftarContentDialog"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:CommunityToolkit.WinUI.Controls"
+    mc:Ignorable="d">
+
+    <Grid>
+        <ScrollView>
+            <StackPanel>
+                <HyperlinkButton Content="Deteksi Lokasi Saya Mengugnakan GPS" />
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Provinsi" Margin="0,0,0,12" />
+                <controls:WrapPanel Orientation="Horizontal" HorizontalSpacing="5" VerticalSpacing="5" x:Name="DaftarProvinsi">
+                    <ToggleButton Tag="11" Content="Aceh" Click="ProvinsiButton" />
+                    <ToggleButton Tag="12" Content="Sumatera Utara" Click="ProvinsiButton" />
+                    <ToggleButton Tag="13" Content="Sumatera Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="14" Content="Riau" Click="ProvinsiButton" />
+                    <ToggleButton Tag="15" Content="Jambi" Click="ProvinsiButton" />
+                    <ToggleButton Tag="16" Content="Sumatera Selatan" Click="ProvinsiButton" />
+                    <ToggleButton Tag="17" Content="Bengkulu" Click="ProvinsiButton" />
+                    <ToggleButton Tag="18" Content="Lampung" Click="ProvinsiButton" />
+                    <ToggleButton Tag="19" Content="Kepulauan Bangka Belitung" Click="ProvinsiButton" />
+                    <ToggleButton Tag="21" Content="Kepulauan Riau" Click="ProvinsiButton" />
+                    <ToggleButton Tag="31" Content="DKI Jakarta" Click="ProvinsiButton" />
+                    <ToggleButton Tag="32" Content="Jawa Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="33" Content="Jawa Tengah" Click="ProvinsiButton" />
+                    <ToggleButton Tag="34" Content="DI Yogyakarta" Click="ProvinsiButton" />
+                    <ToggleButton Tag="35" Content="Jawa Timur" Click="ProvinsiButton" />
+                    <ToggleButton Tag="36" Content="Banten" Click="ProvinsiButton" />
+                    <ToggleButton Tag="51" Content="Bali" Click="ProvinsiButton" />
+                    <ToggleButton Tag="52" Content="Nusa Tenggara Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="53" Content="Nusa Tenggara Timur" Click="ProvinsiButton" />
+                    <ToggleButton Tag="61" Content="Kalimantan Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="62" Content="Kalimantan Tengah" Click="ProvinsiButton" />
+                    <ToggleButton Tag="63" Content="Kalimantan Selatan" Click="ProvinsiButton" />
+                    <ToggleButton Tag="64" Content="Kalimantan Timur" Click="ProvinsiButton" />
+                    <ToggleButton Tag="65" Content="Kalimantan Utara" Click="ProvinsiButton" />
+                    <ToggleButton Tag="71" Content="Sulawesi Utara" Click="ProvinsiButton" />
+                    <ToggleButton Tag="72" Content="Sulawesi Tengah" Click="ProvinsiButton" />
+                    <ToggleButton Tag="73" Content="Sulawesi Selatan" Click="ProvinsiButton" />
+                    <ToggleButton Tag="74" Content="Sulawesi Tenggara" Click="ProvinsiButton" />
+                    <ToggleButton Tag="75" Content="Gorontalo" Click="ProvinsiButton" />
+                    <ToggleButton Tag="76" Content="Sulawesi Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="81" Content="Maluku" Click="ProvinsiButton" />
+                    <ToggleButton Tag="82" Content="Maluku Utara" Click="ProvinsiButton" />
+                    <ToggleButton Tag="91" Content="Papua Barat" Click="ProvinsiButton" />
+                    <ToggleButton Tag="92" Content="Papua" Click="ProvinsiButton" />
+                    <ToggleButton Tag="93" Content="Papua Tengah" Click="ProvinsiButton" />
+                    <ToggleButton Tag="94" Content="Papua Pegunungan" Click="ProvinsiButton" />
+                    <ToggleButton Tag="95" Content="Papua Selatan" Click="ProvinsiButton" />
+                    <ToggleButton Tag="96" Content="Papua Barat Daya" Click="ProvinsiButton" />
+                </controls:WrapPanel>
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Kota/Kabupaten" Margin="0,10,0,12" />
+                <TextBlock Text="(Pilih Provinsi Terlebih Dahulu)" Margin="0,0,0,12" x:Name="KotaKabInfoTextBlock" />
+                <ItemsRepeater x:Name="MyItemsRepeater">
+                    <ItemsRepeater.Layout>
+                        <controls:WrapLayout Orientation="Horizontal" VerticalSpacing="5" HorizontalSpacing="5"/>
+                    </ItemsRepeater.Layout>
+                    <ItemsRepeater.ItemTemplate>
+                        <DataTemplate>
+                            <ToggleButton Tag="{Binding KDPKAB}" Content="{Binding NAMOBJ}" Click="KotaKabButton" />
+                        </DataTemplate>
+                    </ItemsRepeater.ItemTemplate>
+                </ItemsRepeater>
+
+            </StackPanel>
+        </ScrollView>
+    </Grid>
+</Page>

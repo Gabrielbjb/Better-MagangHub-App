@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="maganghub.SettingsList.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:maganghub.SettingsList"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:ui="using:CommunityToolkit.WinUI"
+    xmlns:controls="using:CommunityToolkit.WinUI.Controls"
+    mc:Ignorable="d">
+
+    <StackPanel>
+        <controls:SettingsCard x:Name="settingsCard" Description="This is a default card, with the Header, HeaderIcon, Description and Content set." Header="This is the Header" HeaderIcon="{ui:FontIcon Glyph=&#xE799;}" IsEnabled="{x:Bind IsCardEnabled, Mode=OneWay}">
+            <NumberBox x:Name="NumberBoxSpinButtonPlacementExample" Value="50" SpinButtonPlacementMode="Inline" SmallChange="5" LargeChange="10" />
+        </controls:SettingsCard>
+    </StackPanel>
+</Page>

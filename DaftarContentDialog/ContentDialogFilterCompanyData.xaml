@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="maganghub.DaftarContentDialog.ContentDialogFilterCompanyData"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:maganghub.DaftarContentDialog"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:CommunityToolkit.WinUI.Controls"
+    mc:Ignorable="d">
+
+    <Grid>
+        <ScrollView>
+            <StackPanel>
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Jenis Perusahaan" Margin="0,0,0,12" />
+                <controls:WrapPanel Orientation="Horizontal" HorizontalSpacing="5" VerticalSpacing="5">
+                    <ToggleButton Tag="Swasta" Content="Swasta" Click="CompanyTypeButton" IsChecked="True"/>
+                    <ToggleButton Tag="Pemerintah" Content="Pemerintah" Click="CompanyTypeButton" IsChecked="True"/>
+                </controls:WrapPanel>
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Nama Perusahaan" Margin="0,10,0,12" />
+                <controls:WrapPanel Orientation="Horizontal" HorizontalSpacing="5" VerticalSpacing="5">
+                    <ToggleButton Tag="Swasta" Content="PT. Buana Karya Bhakti" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Pemerintah" Content="Kharisma Inti Usaha" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Swasta" Content="PT. PT Nogopatmolo" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Pemerintah" Content="Yayasan Hasnur Centre" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Swasta" Content="PT. Loka Laboratorium Kesehatan Masyarakat Tanah Bumbu" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Pemerintah" Content="Adhom Farm Indonesia" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Swasta" Content="PT. Yayasan Hasnur Centre" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Pemerintah" Content="Yakini Family You" Click="CompanyTypeButton" />
+                    <ToggleButton Tag="Swasta" Content="PT. Perusahaan Perseroan (Persero) PT. Perusahaan Listrik Negara" Click="CompanyTypeButton" />
+                </controls:WrapPanel>
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Kuota DIbutuhkan" Margin="0,10,0,12" />
+                <controls:WrapPanel Orientation="Horizontal" HorizontalSpacing="5" VerticalSpacing="5">
+                    <TextBox x:Name="MinQuotaTextBox" Header="Kuota Minimum" Width="150" />
+                    <TextBox x:Name="MaxQuotaTextBox" Header="Kuota Maksimum" Width="150" />
+                </controls:WrapPanel>
+                <TextBlock Style="{ThemeResource BaseTextBlockStyle}" Text="Kuota Terdaftar" Margin="0,10,0,12" />
+                <controls:WrapPanel Orientation="Horizontal" HorizontalSpacing="5" VerticalSpacing="5">
+                    <TextBox Header="Kuota Minimum" Width="150" />
+                    <TextBox Header="Kuota Maksimum" Width="150" />
+                </controls:WrapPanel>
+                <CheckBox Content="Jangan Tampilkan Kuota Terdaftar yang Melebihi Kuota DIbutuhkan"/>
+            </StackPanel>
+        </ScrollView>
+
+    </Grid>
+</Page>
